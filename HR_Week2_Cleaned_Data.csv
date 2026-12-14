@@ -1,0 +1,251 @@
+Employee_ID,Employee_Name,Age,Gender,Department,Job_Role,Monthly_Salary_INR,Joining_Date,Years_of_Experience,Performance_Rating,Training_Hours_Last_Year,Projects_Completed,Overtime_Hours_Monthly,Attrition
+EMP243,Myra Rao,49.0,Male,IT,Data Analyst,47000.0,2020-09-21,7.0,4.0,0.0,10.0,34.0,No
+EMP116,Kabir Joshi,43.0,Male,Operations,Operations Manager,129000.0,2025-12-19,2.0,4.0,33.0,8.0,17.0,No
+EMP167,Reyansh Sharma,35.0,Female,Marketing,Digital Marketing Specialist,88000.0,2016-06-12,8.0,3.0,56.0,11.0,23.0,No
+EMP203,Dev Iyer,34.0,Female,Finance,Finance Manager,37000.0,2017-11-02,0.0,4.0,45.0,11.0,23.0,No
+EMP205,Aisha Shah,43.0,Female,Operations,Operations Manager,129000.0,2019-02-15,4.0,4.0,18.0,6.0,27.0,No
+EMP206,Samar Iyer,21.0,Female,Marketing,Marketing Manager,117000.0,2025-07-14,0.0,4.0,26.0,2.0,36.0,No
+EMP119,Tara Kulkarni,21.0,Male,Operations,Operations Manager,81000.0,2021-05-03,0.0,4.0,38.0,2.0,1.0,No
+EMP097,Rohan Mehta,30.0,Male,Marketing,Marketing Manager,107000.0,2017-08-22,8.0,3.0,46.0,5.0,12.0,No
+EMP220,Aarav Iyer,40.0,Female,Operations,Operations Manager,31000.0,2016-01-16,13.0,2.0,36.0,3.0,11.0,No
+EMP073,Reyansh Rao,60.0,Male,Sales,Sales Manager,93000.0,2017-07-12,22.0,3.0,23.0,0.0,36.0,No
+EMP038,Kabir Deshmukh,48.0,Male,Operations,Operations Analyst,110000.0,2024-12-02,4.0,4.0,45.0,7.0,11.0,Yes
+EMP177,Neel Iyer,42.0,Male,Sales,Sales Executive,105000.0,2023-04-08,16.0,3.0,4.0,0.0,23.0,Yes
+EMP233,Ishaan Mehta,53.0,Female,Finance,Financial Analyst,23000.0,2025-05-28,14.0,3.0,7.0,10.0,18.0,No
+EMP118,Sana Shah,52.0,Female,HR,HR Executive,83000.0,2015-03-28,15.0,4.0,64.0,2.0,38.0,No
+EMP144,Ishaan Kulkarni,26.0,Female,IT,Data Analyst,127000.0,2017-12-06,8.0,4.0,41.0,1.0,10.0,No
+EMP248,Pooja Sharma,31.0,Male,IT,Data Analyst,109000.0,2017-04-24,9.0,4.0,47.0,12.0,8.0,Yes
+EMP236,Kiara Kulkarni,43.0,Female,IT,Business Development Executive,75000.0,2016-03-25,22.0,4.0,23.0,4.0,41.0,No
+EMP216,Aisha Iyer,22.0,Male,Marketing,Marketing Executive,122000.0,2015-02-21,4.0,5.0,57.0,3.0,46.0,No
+EMP063,Neel Sharma,44.0,Female,Finance,Finance Manager,85000.0,,25.0,5.0,39.0,8.0,3.0,Yes
+EMP002,Aarav Kapoor,55.0,Female,Marketing,Digital Marketing Specialist,54000.0,2017-07-17,20.0,3.0,30.0,12.0,38.0,No
+EMP083,Karan Kapoor,43.0,Female,Marketing,Marketing Manager,73000.0,2022-06-24,3.0,2.0,44.0,15.0,19.0,No
+EMP242,Kiara Kulkarni,35.0,Male,Finance,Financial Analyst,48000.0,2018-07-12,8.0,3.0,14.0,9.0,16.0,No
+EMP157,Aarav Singh,26.0,Female,Operations,Operations Executive,130000.0,2015-11-01,2.0,3.0,46.0,1.0,9.0,Yes
+EMP021,Pooja Mehta,21.0,Male,Marketing,Marketing Executive,53000.0,2016-07-20,1.0,3.0,2.0,0.0,31.0,Yes
+EMP234,Rohan Khan,48.0,Male,Finance,Financial Analyst,109000.0,2022-07-12,21.0,3.0,26.0,10.0,21.0,Yes
+EMP232,Kiara Kulkarni,21.0,Male,Marketing,Marketing Manager,100000.0,2017-06-23,3.0,1.0,66.0,3.0,15.0,No
+EMP162,Ishaan Mishra,34.0,Female,IT,System Administrator,81000.0,2020-07-11,14.0,3.0,6.0,3.0,20.0,No
+EMP192,Aarav Rao,44.0,Female,Marketing,Marketing Manager,144000.0,2015-07-28,2.0,3.0,16.0,0.0,34.0,No
+EMP175,Pooja Deshmukh,59.0,Female,IT,Software Developer,59000.0,2021-02-05,4.0,3.0,69.0,5.0,37.0,No
+EMP106,Pooja Joshi,43.0,Female,Sales,Business Development Executive,48000.0,2024-04-03,20.0,4.0,52.0,14.0,32.0,No
+EMP014,Diya Khan,40.0,Female,IT,Data Analyst,103000.0,2025-03-16,12.0,4.0,9.0,14.0,46.0,Yes
+EMP188,Sana Singh,46.0,Male,Operations,Operations Analyst,106000.0,2018-06-07,9.0,3.0,26.0,9.0,37.0,No
+EMP132,Sana Iyer,30.0,Male,HR,HR Executive,144000.0,2018-12-09,0.0,3.0,28.0,2.0,40.0,No
+EMP032,Neel Deshmukh,31.0,Male,HR,HR Manager,51000.0,2025-07-28,6.0,3.0,50.0,1.0,1.0,No
+EMP017,Reyansh Mishra,27.0,Female,Marketing,Digital Marketing Specialist,39000.0,2017-09-28,7.0,4.0,1.0,6.0,14.0,Yes
+EMP121,Myra Sharma,42.0,Male,Sales,Business Development Executive,74000.0,2022-09-09,10.0,5.0,24.0,7.0,31.0,No
+EMP150,Samar Shah,58.0,Female,Sales,Sales Manager,46000.0,2015-06-18,16.0,4.0,32.0,2.0,0.0,No
+EMP187,Kiara Mehta,47.0,Male,Finance,Financial Analyst,61000.0,2022-06-14,4.0,5.0,22.0,15.0,41.0,No
+EMP065,Aarav Deshmukh,55.0,Male,Marketing,Marketing Executive,64000.0,,3.0,3.0,59.0,0.0,35.0,No
+EMP035,Dev Mishra,53.0,Female,IT,System Administrator,101000.0,2019-10-09,15.0,4.0,55.0,8.0,32.0,No
+EMP088,Ira Rao,39.0,Male,IT,Digital Marketing Specialist,107000.0,,19.0,1.0,10.0,11.0,36.0,Yes
+EMP066,Arjun Singh,44.0,Male,Finance,Financial Analyst,31000.0,2023-11-28,22.0,4.0,38.0,5.0,18.0,No
+EMP208,Ira Mehta,52.0,Male,Marketing,Digital Marketing Specialist,140000.0,2025-07-23,9.0,3.0,71.0,1.0,41.0,No
+EMP172,Samar Patel,54.0,Male,Operations,Operations Manager,131000.0,2025-04-23,13.0,5.0,29.0,0.0,16.0,No
+EMP076,Neel Kulkarni,53.0,Female,Sales,Sales Manager,40000.0,2024-04-13,17.0,5.0,73.0,10.0,12.0,No
+EMP245,Ira Mishra,34.0,Female,Sales,Business Development Executive,36000.0,2023-10-25,2.0,4.0,71.0,13.0,30.0,No
+EMP231,Nisha Kulkarni,59.0,Female,Finance,Accountant,72000.0,2020-01-17,22.0,2.0,56.0,2.0,28.0,No
+EMP041,Pooja Joshi,34.0,Female,Operations,Operations Manager,81000.0,,8.0,3.0,36.0,11.0,30.0,Yes
+EMP239,Myra Kapoor,38.0,Male,Operations,Operations Analyst,100000.0,2020-09-15,1.0,3.0,73.0,15.0,9.0,Yes
+EMP149,Dev Kulkarni,60.0,Female,Sales,Sales Manager,36000.0,2018-08-10,7.0,5.0,9.0,14.0,18.0,No
+EMP153,Vivaan Rao,57.0,Female,Operations,Operations Executive,51000.0,2024-08-16,15.0,5.0,27.0,2.0,19.0,No
+EMP147,Aarav Iyer,53.0,Male,Sales,Sales Manager,148000.0,2020-05-24,9.0,4.0,16.0,4.0,38.0,No
+EMP136,Reyansh Mishra,48.0,Female,IT,Software Developer,141000.0,2015-06-17,16.0,3.0,20.0,1.0,23.0,No
+EMP093,Rohan Iyer,47.0,Male,HR,HR Executive,124000.0,2020-05-28,2.0,3.0,67.0,6.0,43.0,No
+EMP034,Samar Shah,57.0,Female,Operations,Operations Manager,81000.0,2023-06-21,9.0,4.0,24.0,7.0,45.0,No
+EMP164,Neel Patel,55.0,Male,IT,Data Analyst,36000.0,2021-12-06,18.0,5.0,9.0,2.0,0.0,No
+EMP061,Pooja Deshmukh,36.0,Female,HR,HR Manager,73000.0,2023-10-17,4.0,3.0,39.0,3.0,26.0,No
+EMP165,Aarav Kapoor,50.0,Male,Finance,Financial Analyst,78000.0,2021-02-03,8.0,4.0,73.0,4.0,44.0,No
+EMP031,Ananya Kapoor,44.0,Female,IT,QA Engineer,69000.0,2020-03-27,21.0,5.0,3.0,1.0,14.0,No
+EMP042,Myra Kapoor,49.0,Female,Sales,Sales Executive,30000.0,2015-01-20,12.0,3.0,73.0,4.0,6.0,No
+EMP027,Aisha Mehta,26.0,Female,HR,HR Executive,66000.0,2024-06-24,1.0,3.0,9.0,9.0,32.0,No
+EMP194,Sana Joshi,42.0,Male,Finance,Data Analyst,54000.0,2018-12-02,1.0,4.0,24.0,12.0,37.0,No
+EMP046,Tara Kapoor,60.0,Female,Marketing,Marketing Executive,81000.0,2021-01-02,6.0,3.0,75.0,2.0,21.0,Yes
+EMP009,Arjun Kapoor,56.0,Male,HR,Talent Acquisition Specialist,28000.0,2020-10-23,8.0,4.0,47.0,13.0,50.0,No
+EMP137,Kabir Shah,50.0,Female,IT,Marketing Executive,83000.0,2024-03-01,8.0,4.0,34.0,11.0,43.0,No
+EMP091,Riya Iyer,30.0,Male,IT,Data Analyst,28000.0,2019-01-05,9.0,4.0,68.0,14.0,46.0,Yes
+EMP235,Reyansh Nair,32.0,Male,IT,QA Engineer,98000.0,2017-02-02,3.0,4.0,26.0,3.0,19.0,No
+EMP249,Ira Kapoor,59.0,Male,Finance,Accountant,60000.0,2017-12-05,8.0,4.0,19.0,10.0,8.0,Yes
+EMP210,Kabir Kulkarni,43.0,Female,Finance,Accountant,49000.0,2023-03-03,3.0,3.0,21.0,2.0,22.0,Yes
+EMP008,Samar Kapoor,30.0,Female,Marketing,Marketing Manager,35000.0,2015-05-20,11.0,4.0,50.0,4.0,38.0,Yes
+EMP190,Arjun Nair,43.0,Male,Sales,Sales Executive,38000.0,2019-03-16,2.0,4.0,15.0,1.0,33.0,No
+EMP104,Rohan Khan,60.0,Female,Finance,Accountant,118000.0,2024-05-19,7.0,3.0,52.0,15.0,29.0,No
+EMP131,Aisha Kulkarni,29.0,Male,IT,Data Analyst,136000.0,2024-05-05,8.0,1.0,38.0,2.0,12.0,Yes
+EMP059,Kabir Iyer,43.0,Male,IT,Software Developer,82000.0,2020-09-23,3.0,4.0,79.0,6.0,26.0,No
+EMP096,Aisha Nair,51.0,Female,Operations,Operations Analyst,53000.0,2021-01-05,12.0,4.0,8.0,10.0,25.0,No
+EMP015,Samar Kulkarni,25.0,Male,Sales,Sales Manager,141000.0,2021-06-11,6.0,5.0,63.0,3.0,6.0,Yes
+EMP215,Kabir Mehta,45.0,Female,IT,QA Engineer,133000.0,2023-05-30,16.0,4.0,26.0,6.0,38.0,Yes
+EMP003,Rohan Khan,52.0,Male,Sales,Sales Manager,93000.0,2019-07-02,8.0,4.0,32.0,1.0,42.0,No
+EMP092,Aditya Patel,27.0,Female,Sales,Sales Executive,81000.0,2025-12-24,4.0,3.0,36.0,8.0,27.0,No
+EMP171,Riya Joshi,43.0,Non-binary,Operations,Operations Analyst,26000.0,2017-05-25,1.0,3.0,19.0,3.0,30.0,No
+EMP060,Tara Mehta,32.0,Female,Marketing,Digital Marketing Specialist,34000.0,2022-11-09,9.0,3.0,74.0,4.0,27.0,No
+EMP071,Sana Patel,28.0,Female,IT,Digital Marketing Specialist,48000.0,2018-08-12,2.0,4.0,43.0,6.0,24.0,No
+EMP151,Neel Singh,49.0,Male,Finance,Financial Analyst,65000.0,2019-06-05,22.0,1.0,38.0,12.0,4.0,No
+EMP062,Sana Iyer,42.0,Female,IT,Data Analyst,143000.0,2023-04-24,0.0,5.0,78.0,13.0,22.0,No
+EMP043,Tara Iyer,35.0,Female,Sales,Sales Executive,85000.0,2021-03-22,11.0,5.0,79.0,0.0,4.0,No
+EMP135,Diya Joshi,33.0,Female,Sales,Sales Executive,45000.0,2017-10-16,14.0,5.0,35.0,5.0,34.0,No
+EMP196,Samar Iyer,34.0,Female,Finance,Financial Analyst,145000.0,2021-06-19,8.0,3.0,40.0,2.0,41.0,No
+EMP084,Tara Iyer,43.0,Female,IT,Data Analyst,65000.0,2020-04-21,4.0,3.0,19.0,12.0,38.0,No
+EMP037,Samar Khan,55.0,Female,Operations,Operations Executive,52000.0,2019-09-20,13.0,4.0,15.0,1.0,9.0,No
+EMP152,Diya Iyer,52.0,Female,Marketing,Digital Marketing Specialist,90000.0,2015-06-03,2.0,5.0,74.0,6.0,33.0,No
+EMP028,Reyansh Khan,52.0,Male,Operations,Operations Manager,133000.0,2017-10-12,17.0,4.0,8.0,5.0,44.0,No
+EMP090,Ishaan Deshmukh,24.0,Male,Operations,Operations Manager,148000.0,2018-02-13,4.0,3.0,6.0,5.0,14.0,Yes
+EMP122,Kiara Joshi,54.0,Female,HR,HR Manager,41000.0,2020-03-21,20.0,3.0,66.0,9.0,18.0,Yes
+EMP199,Nisha Khan,33.0,Female,IT,System Administrator,27000.0,2018-07-08,14.0,4.0,38.0,3.0,6.0,No
+EMP227,Ira Deshmukh,23.0,Female,Sales,Business Development Executive,66000.0,2020-12-12,0.0,4.0,11.0,15.0,29.0,No
+EMP024,Rohan Kapoor,60.0,Female,Finance,Accountant,121000.0,2017-05-13,6.0,2.0,14.0,10.0,25.0,Yes
+EMP007,Rohan Shah,25.0,Male,Finance,Financial Analyst,53000.0,2018-03-17,6.0,3.0,59.0,5.0,20.0,No
+EMP120,Neel Deshmukh,29.0,Female,Marketing,Marketing Executive,134000.0,2020-08-29,1.0,4.0,21.0,7.0,12.0,No
+EMP079,Samar Rao,54.0,Male,HR,HR Executive,148000.0,2025-03-22,11.0,4.0,63.0,11.0,2.0,No
+EMP145,Reyansh Nair,27.0,Male,Finance,Accountant,69000.0,2019-02-03,5.0,2.0,24.0,2.0,28.0,No
+EMP025,Aditya Mishra,21.0,Male,Marketing,Marketing Manager,96000.0,2023-01-17,3.0,5.0,45.0,14.0,48.0,No
+EMP001,Samar Mehta,27.0,Female,HR,HR Executive,28000.0,2016-08-08,2.0,2.0,75.0,10.0,41.0,No
+EMP193,Rohan Iyer,54.0,Female,Marketing,Marketing Manager,100000.0,2017-07-15,11.0,4.0,33.0,9.0,40.0,No
+EMP143,Riya Kapoor,47.0,Female,Sales,Business Development Executive,71000.0,2021-09-07,18.0,4.0,43.0,12.0,25.0,Yes
+EMP159,Arjun Nair,43.0,Male,Operations,Operations Executive,108000.0,2022-10-20,11.0,3.0,68.0,5.0,13.0,No
+EMP039,Sana Mehta,43.0,Female,Sales,Sales Manager,107000.0,2022-12-03,17.0,3.0,22.0,4.0,20.0,No
+EMP139,Riya Singh,58.0,Female,Marketing,Marketing Manager,51000.0,2016-06-13,1.0,5.0,13.0,2.0,47.0,No
+EMP176,Ira Nair,46.0,Female,Sales,Business Development Executive,94000.0,2017-12-05,1.0,3.0,39.0,7.0,27.0,No
+EMP146,Aisha Patel,32.0,Male,Sales,Business Development Executive,140000.0,2024-05-06,10.0,3.0,74.0,0.0,44.0,No
+EMP019,Vivaan Sharma,48.0,Male,HR,Talent Acquisition Specialist,106000.0,2017-05-27,22.0,4.0,44.0,3.0,26.0,Yes
+EMP218,Aisha Mishra,25.0,Male,Finance,Financial Analyst,105000.0,2025-09-20,5.0,4.0,1.0,9.0,42.0,No
+EMP212,Kabir Deshmukh,44.0,Male,Operations,Operations Manager,131000.0,2015-10-30,8.0,3.0,46.0,3.0,3.0,No
+EMP241,Rohan Sharma,21.0,Female,IT,HR Manager,42000.0,2015-07-23,1.0,3.0,70.0,6.0,1.0,No
+EMP130,Karan Sharma,56.0,Female,IT,Data Analyst,46000.0,2025-08-30,2.0,3.0,73.0,13.0,0.0,No
+EMP069,Aarav Rao,30.0,Female,Marketing,Marketing Manager,120000.0,,9.0,4.0,64.0,8.0,3.0,No
+EMP247,Meera Kulkarni,38.0,Female,Finance,HR Executive,53000.0,2016-09-30,12.0,3.0,25.0,6.0,50.0,No
+EMP095,Tara Khan,27.0,Female,Operations,Operations Manager,86000.0,2023-12-30,5.0,4.0,34.0,13.0,11.0,No
+EMP112,Tara Deshmukh,43.0,Female,IT,Data Analyst,83000.0,2024-10-19,21.0,4.0,75.0,12.0,20.0,No
+EMP179,Ananya Deshmukh,60.0,Male,Marketing,Marketing Manager,124000.0,2025-02-24,23.0,3.0,62.0,7.0,42.0,Yes
+EMP110,Kabir Nair,56.0,Male,IT,Data Analyst,38000.0,2015-09-07,5.0,4.0,19.0,12.0,8.0,No
+EMP057,Samar Khan,53.0,Female,Sales,Sales Manager,81000.0,2024-09-02,1.0,3.0,78.0,14.0,46.0,No
+EMP181,Pooja Deshmukh,41.0,Male,Finance,Finance Manager,141000.0,2018-10-26,22.0,4.0,31.0,15.0,48.0,No
+EMP055,Kabir Nair,53.0,Female,HR,HR Manager,44000.0,2017-03-02,14.0,3.0,54.0,2.0,31.0,Yes
+EMP133,Aditya Rao,56.0,Male,Marketing,Digital Marketing Specialist,81000.0,2025-01-07,12.0,3.0,8.0,9.0,45.0,No
+EMP222,Karan Joshi,43.0,Female,IT,Software Developer,96000.0,2023-01-22,2.0,2.0,75.0,11.0,12.0,No
+EMP219,Nisha Patel,55.0,Female,HR,Talent Acquisition Specialist,138000.0,2015-04-04,16.0,3.0,80.0,1.0,12.0,No
+EMP230,Diya Iyer,29.0,Male,HR,HR Executive,126000.0,2015-08-12,7.0,4.0,14.0,0.0,46.0,No
+EMP044,Nisha Shah,59.0,Female,Finance,Financial Analyst,118000.0,2017-07-18,6.0,3.0,71.0,10.0,11.0,No
+EMP006,Diya Singh,60.0,Female,Sales,Sales Manager,81000.0,2015-12-31,4.0,4.0,42.0,2.0,9.0,No
+EMP186,Ira Mishra,39.0,Male,HR,HR Executive,107000.0,2015-12-03,3.0,5.0,32.0,5.0,13.0,No
+EMP018,Riya Joshi,41.0,Male,HR,Talent Acquisition Specialist,91000.0,2015-03-16,14.0,4.0,69.0,11.0,48.0,No
+EMP200,Ira Mishra,41.0,Male,Marketing,Digital Marketing Specialist,35000.0,,22.0,3.0,12.0,8.0,50.0,No
+EMP081,Aarav Kapoor,57.0,Male,IT,QA Engineer,100000.0,2021-10-07,8.0,3.0,18.0,0.0,2.0,No
+EMP052,Karan Kulkarni,55.0,Male,Marketing,Digital Marketing Specialist,124000.0,,8.0,5.0,63.0,8.0,27.0,No
+EMP080,Kiara Shah,24.0,Male,Finance,Accountant,87000.0,2018-08-05,3.0,4.0,50.0,5.0,16.0,No
+EMP142,Riya Rao,48.0,Male,Sales,Sales Manager,81000.0,2024-04-06,21.0,3.0,47.0,7.0,21.0,No
+EMP156,Aarav Patel,48.0,Female,Sales,Sales Executive,28000.0,2025-01-21,11.0,3.0,20.0,8.0,22.0,No
+EMP030,Samar Rao,55.0,Female,IT,Software Developer,117000.0,2024-08-07,12.0,5.0,12.0,13.0,12.0,No
+EMP100,Pooja Deshmukh,28.0,Male,Finance,Accountant,65000.0,,4.0,3.0,33.0,10.0,31.0,Yes
+EMP074,Reyansh Shah,53.0,Female,Marketing,Marketing Executive,97000.0,2023-08-15,4.0,4.0,20.0,10.0,36.0,No
+EMP141,Nisha Nair,39.0,Male,Marketing,Marketing Manager,39000.0,2023-05-15,16.0,2.0,46.0,1.0,47.0,No
+EMP085,Ishaan Sharma,34.0,Female,Marketing,Marketing Executive,111000.0,2015-11-25,9.0,4.0,60.0,4.0,18.0,Yes
+EMP048,Karan Shah,24.0,Male,Marketing,Marketing Manager,56000.0,2019-01-05,3.0,3.0,11.0,11.0,26.0,No
+EMP026,Myra Kulkarni,56.0,Male,Finance,Finance Manager,69000.0,2018-11-07,19.0,5.0,37.0,7.0,18.0,No
+EMP166,Meera Nair,55.0,Male,Sales,Sales Manager,70000.0,2025-06-13,0.0,3.0,4.0,10.0,4.0,No
+EMP078,Aisha Mehta,25.0,Male,Finance,Accountant,34000.0,2020-10-29,2.0,5.0,38.0,8.0,20.0,No
+EMP004,Meera Patel,60.0,Female,IT,QA Engineer,53000.0,2021-06-08,3.0,4.0,1.0,12.0,43.0,No
+EMP207,Samar Shah,32.0,Female,Marketing,Sales Executive,33000.0,2015-05-01,0.0,3.0,44.0,3.0,17.0,No
+EMP128,Nisha Deshmukh,29.0,Female,Operations,Operations Manager,106000.0,2023-04-23,0.0,3.0,17.0,10.0,31.0,No
+EMP126,Nisha Patel,26.0,Female,Marketing,Digital Marketing Specialist,149000.0,2022-11-30,5.0,2.0,45.0,9.0,19.0,No
+EMP225,Rohan Iyer,52.0,Male,Sales,Business Development Executive,129000.0,2020-03-02,17.0,5.0,8.0,2.0,41.0,No
+EMP226,Vivaan Sharma,43.0,Male,Sales,Business Development Executive,50000.0,2019-04-13,14.0,4.0,10.0,8.0,45.0,No
+EMP047,Diya Mehta,33.0,Male,Marketing,Marketing Manager,40000.0,2015-05-23,6.0,2.0,62.0,5.0,42.0,No
+EMP201,Karan Joshi,51.0,Female,HR,Talent Acquisition Specialist,34000.0,2020-07-05,10.0,3.0,68.0,4.0,31.0,No
+EMP029,Kiara Shah,39.0,Male,Operations,Operations Analyst,148000.0,2018-06-08,4.0,4.0,67.0,10.0,16.0,No
+EMP182,Aisha Deshmukh,43.0,Female,IT,QA Engineer,61000.0,2020-03-09,24.0,3.0,1.0,6.0,32.0,Yes
+EMP228,Diya Mishra,40.0,Male,Sales,Business Development Executive,77000.0,2017-01-17,1.0,3.0,34.0,12.0,1.0,Yes
+EMP148,Ira Patel,53.0,Male,HR,Talent Acquisition Specialist,56000.0,2018-12-23,11.0,4.0,79.0,0.0,23.0,No
+EMP158,Kiara Khan,40.0,Male,Sales,Sales Executive,55000.0,2017-09-15,7.0,3.0,31.0,11.0,38.0,No
+EMP077,Aarav Singh,47.0,Male,IT,QA Engineer,149000.0,2020-01-12,21.0,4.0,34.0,2.0,10.0,No
+EMP068,Pooja Mehta,54.0,Female,Sales,Business Development Executive,23000.0,2020-03-06,6.0,3.0,2.0,13.0,22.0,No
+EMP113,Vivaan Deshmukh,31.0,Female,Sales,Business Development Executive,89000.0,2019-02-21,12.0,5.0,58.0,10.0,42.0,Yes
+EMP238,Ishaan Kapoor,40.0,Male,Sales,Sales Manager,26000.0,2023-02-22,4.0,3.0,64.0,10.0,7.0,No
+EMP250,Arjun Rao,37.0,Female,HR,Talent Acquisition Specialist,66000.0,2024-04-04,18.0,3.0,55.0,15.0,32.0,No
+EMP103,Aarav Kulkarni,33.0,Male,IT,QA Engineer,135000.0,2023-10-21,13.0,4.0,16.0,7.0,33.0,No
+EMP240,Pooja Khan,34.0,Male,HR,HR Executive,137000.0,2023-01-24,16.0,4.0,47.0,0.0,9.0,Yes
+EMP155,Tara Singh,46.0,Female,HR,HR Executive,72000.0,2016-06-17,19.0,4.0,0.0,2.0,10.0,No
+EMP173,Arjun Khan,42.0,Male,IT,QA Engineer,105000.0,2015-11-08,12.0,4.0,74.0,13.0,35.0,No
+EMP108,Arjun Patel,55.0,Male,Sales,Sales Manager,127000.0,2019-07-01,19.0,3.0,43.0,15.0,43.0,No
+EMP117,Ishaan Mehta,56.0,Female,Finance,Accountant,43000.0,2016-12-17,4.0,3.0,36.0,7.0,48.0,Yes
+EMP198,Meera Mishra,56.0,Male,HR,HR Manager,150000.0,2020-02-12,3.0,5.0,33.0,3.0,34.0,No
+EMP127,Aarav Mishra,55.0,Female,Sales,Business Development Executive,26000.0,2024-06-08,12.0,4.0,77.0,8.0,17.0,No
+EMP214,Rohan Joshi,25.0,Female,IT,QA Engineer,68000.0,2018-04-23,5.0,2.0,49.0,13.0,34.0,No
+EMP229,Myra Mehta,55.0,Male,Finance,Financial Analyst,93000.0,2025-07-08,22.0,3.0,2.0,6.0,35.0,No
+EMP123,Arjun Rao,32.0,Female,Marketing,Marketing Executive,101000.0,2018-09-04,8.0,4.0,77.0,4.0,0.0,Yes
+EMP049,Tara Joshi,32.0,Female,Finance,Financial Analyst,26000.0,2018-08-29,6.0,3.0,17.0,7.0,39.0,No
+EMP089,Meera Khan,60.0,Male,HR,HR Manager,57000.0,2022-04-29,10.0,5.0,1.0,4.0,4.0,No
+EMP170,Aarav Mishra,33.0,Male,Marketing,Digital Marketing Specialist,134000.0,2020-03-06,8.0,4.0,38.0,13.0,49.0,No
+EMP140,Arjun Singh,48.0,Female,Sales,Business Development Executive,31000.0,2017-03-25,18.0,3.0,9.0,9.0,16.0,No
+EMP224,Ira Mishra,26.0,Female,IT,System Administrator,140000.0,2025-04-17,1.0,5.0,36.0,2.0,27.0,Yes
+EMP022,Neel Deshmukh,34.0,Male,Operations,Operations Manager,32000.0,2015-06-07,15.0,4.0,58.0,5.0,41.0,No
+EMP045,Aisha Iyer,46.0,Female,HR,HR Executive,81000.0,2022-05-10,9.0,4.0,41.0,2.0,19.0,No
+EMP107,Tara Mishra,33.0,Female,Marketing,Marketing Manager,81000.0,2025-09-27,1.0,2.0,7.0,13.0,21.0,No
+EMP237,Neel Joshi,28.0,Male,IT,Software Developer,35000.0,2017-01-03,10.0,2.0,38.0,0.0,13.0,No
+EMP064,Ishaan Singh,47.0,Male,Finance,Accountant,66000.0,2020-10-17,5.0,3.0,48.0,1.0,21.0,Yes
+EMP033,Aarav Nair,45.0,Female,Sales,Business Development Executive,131000.0,2017-01-08,22.0,4.0,0.0,6.0,37.0,Yes
+EMP244,Samar Kapoor,35.0,Female,Sales,Sales Executive,81000.0,2025-01-17,7.0,5.0,48.0,7.0,22.0,No
+EMP125,Meera Kulkarni,24.0,Female,Marketing,Accountant,57000.0,2016-04-23,6.0,4.0,16.0,12.0,45.0,Yes
+EMP115,Rohan Kulkarni,44.0,Male,Marketing,Operations Executive,120000.0,2016-07-14,22.0,4.0,10.0,2.0,17.0,No
+EMP217,Karan Joshi,27.0,Female,Finance,Accountant,34000.0,2020-04-26,4.0,4.0,20.0,2.0,41.0,No
+EMP129,Meera Nair,60.0,Female,Marketing,Marketing Executive,41000.0,2018-02-22,18.0,3.0,33.0,14.0,48.0,No
+EMP213,Karan Mehta,51.0,Male,HR,Talent Acquisition Specialist,24000.0,2019-02-08,8.0,3.0,58.0,8.0,30.0,No
+EMP191,Meera Kulkarni,50.0,Female,Marketing,Digital Marketing Specialist,81000.0,2019-05-07,11.0,4.0,38.0,4.0,11.0,No
+EMP124,Sana Shah,36.0,Female,Finance,Sales Executive,150000.0,2015-03-08,10.0,5.0,50.0,2.0,22.0,No
+EMP101,Kiara Sharma,41.0,Female,Finance,Finance Manager,39000.0,2019-03-22,2.0,1.0,61.0,8.0,50.0,No
+EMP012,Ishaan Khan,36.0,Male,Sales,Sales Manager,57000.0,2021-11-27,0.0,4.0,52.0,11.0,15.0,No
+EMP138,Ananya Singh,36.0,Female,Finance,Accountant,92000.0,2017-12-13,5.0,5.0,10.0,12.0,49.0,No
+EMP184,Ananya Iyer,40.0,Male,Operations,Operations Analyst,134000.0,2021-08-14,9.0,4.0,46.0,0.0,15.0,Yes
+EMP180,Aditya Joshi,43.0,Female,HR,HR Executive,92000.0,2023-12-01,22.0,5.0,58.0,12.0,19.0,No
+EMP154,Kabir Kulkarni,32.0,Male,Marketing,Marketing Executive,96000.0,2021-06-11,10.0,4.0,53.0,12.0,15.0,No
+EMP211,Nisha Kulkarni,56.0,Male,Sales,Sales Executive,39000.0,2015-08-04,5.0,5.0,1.0,10.0,42.0,Yes
+EMP174,Riya Mehta,34.0,Female,IT,Data Analyst,121000.0,2015-05-23,5.0,4.0,15.0,0.0,39.0,No
+EMP178,Ira Deshmukh,56.0,Male,HR,HR Manager,139000.0,2017-01-09,7.0,4.0,38.0,0.0,28.0,No
+EMP013,Arjun Sharma,27.0,Male,HR,Talent Acquisition Specialist,90000.0,2024-12-02,8.0,4.0,40.0,10.0,44.0,No
+EMP183,Kabir Khan,21.0,Female,HR,Talent Acquisition Specialist,141000.0,2023-10-14,0.0,4.0,5.0,7.0,20.0,Yes
+EMP197,Dev Patel,21.0,Male,Marketing,Marketing Executive,24000.0,2017-12-08,2.0,2.0,27.0,2.0,50.0,No
+EMP050,Kiara Joshi,44.0,Female,Finance,Finance Manager,51000.0,2018-10-06,12.0,4.0,69.0,5.0,6.0,No
+EMP161,Samar Patel,55.0,Female,Marketing,Marketing Manager,132000.0,2016-07-10,18.0,3.0,67.0,11.0,1.0,No
+EMP070,Aisha Nair,44.0,Non-binary,Finance,Accountant,28000.0,2018-12-18,5.0,4.0,0.0,1.0,31.0,No
+EMP223,Neel Rao,45.0,Female,Sales,Sales Manager,81000.0,2022-03-11,5.0,4.0,23.0,5.0,8.0,No
+EMP189,Vivaan Sharma,43.0,Female,Sales,Business Development Executive,117000.0,2016-08-21,18.0,4.0,33.0,13.0,24.0,No
+EMP105,Arjun Patel,32.0,Male,IT,System Administrator,103000.0,2023-11-12,1.0,3.0,80.0,10.0,46.0,No
+EMP056,Ishaan Mehta,30.0,Male,HR,Talent Acquisition Specialist,63000.0,2022-09-10,0.0,5.0,55.0,7.0,29.0,No
+EMP058,Riya Iyer,45.0,Male,Marketing,Digital Marketing Specialist,92000.0,2017-05-09,24.0,4.0,41.0,4.0,16.0,Yes
+EMP036,Rohan Kulkarni,35.0,Female,Finance,Finance Manager,37000.0,2025-04-02,3.0,4.0,46.0,6.0,13.0,No
+EMP054,Sana Kapoor,58.0,Male,Marketing,Marketing Manager,86000.0,2020-07-26,1.0,4.0,25.0,10.0,13.0,Yes
+EMP195,Neel Shah,23.0,Female,HR,HR Manager,130000.0,2017-11-17,4.0,3.0,77.0,4.0,14.0,No
+EMP114,Ananya Rao,30.0,Female,Finance,Accountant,81000.0,2018-01-20,9.0,5.0,71.0,13.0,24.0,No
+EMP082,Ananya Khan,29.0,Female,Sales,Sales Executive,130000.0,2022-04-27,2.0,5.0,63.0,4.0,40.0,No
+EMP221,Pooja Deshmukh,44.0,Female,Sales,Sales Executive,99000.0,2021-01-26,16.0,4.0,75.0,4.0,18.0,No
+EMP102,Kiara Nair,49.0,Female,Sales,Sales Manager,56000.0,2017-03-28,20.0,4.0,59.0,14.0,26.0,No
+EMP086,Pooja Kapoor,44.0,Male,Marketing,Marketing Manager,119000.0,2020-07-22,19.0,3.0,38.0,12.0,3.0,No
+EMP005,Meera Khan,46.0,Female,Operations,Operations Manager,149000.0,2015-09-16,21.0,4.0,23.0,0.0,20.0,No
+EMP202,Kabir Khan,55.0,Non-binary,IT,Data Analyst,68000.0,2015-09-23,4.0,3.0,0.0,13.0,7.0,No
+EMP204,Riya Singh,21.0,Female,Finance,Accountant,139000.0,2016-09-08,2.0,4.0,43.0,14.0,2.0,No
+EMP010,Karan Sharma,45.0,Male,HR,HR Executive,81000.0,2021-08-17,14.0,3.0,38.0,3.0,15.0,No
+EMP072,Vivaan Kulkarni,21.0,Female,Finance,Finance Manager,81000.0,2025-02-05,1.0,3.0,64.0,7.0,15.0,Yes
+EMP040,Aisha Patel,53.0,Male,HR,HR Executive,136000.0,2023-09-23,18.0,3.0,58.0,7.0,30.0,No
+EMP209,Dev Khan,53.0,Female,Finance,Business Development Executive,33000.0,2017-05-18,12.0,3.0,57.0,9.0,19.0,No
+EMP016,Kiara Shah,43.0,Male,Finance,Finance Manager,57000.0,2019-01-16,2.0,3.0,6.0,13.0,41.0,No
+EMP168,Aarav Iyer,47.0,Male,Marketing,Marketing Manager,99000.0,2015-11-17,13.0,2.0,46.0,6.0,36.0,No
+EMP109,Aarav Nair,33.0,Female,IT,QA Engineer,24000.0,2021-04-01,3.0,3.0,5.0,8.0,24.0,No
+EMP051,Ishaan Rao,24.0,Female,Finance,Financial Analyst,42000.0,2019-12-19,8.0,3.0,36.0,4.0,24.0,No
+EMP087,Meera Rao,30.0,Male,Marketing,Digital Marketing Specialist,25000.0,2020-02-04,11.0,4.0,38.0,11.0,11.0,No
+EMP011,Reyansh Iyer,54.0,Male,Marketing,Marketing Manager,124000.0,2020-04-13,8.0,4.0,20.0,12.0,40.0,Yes
+EMP098,Myra Patel,48.0,Female,Operations,Operations Analyst,59000.0,2020-09-10,23.0,4.0,76.0,5.0,0.0,No
+EMP134,Aarav Iyer,45.0,Female,Finance,Accountant,80000.0,2018-04-26,3.0,3.0,1.0,6.0,21.0,Yes
+EMP163,Vivaan Mishra,49.0,Female,Operations,Operations Manager,149000.0,2024-02-12,4.0,4.0,17.0,0.0,30.0,No
+EMP023,Dev Singh,54.0,Female,Marketing,Digital Marketing Specialist,41000.0,2024-10-10,1.0,3.0,77.0,2.0,12.0,No
+EMP185,Neel Kapoor,47.0,Male,HR,HR Executive,70000.0,2021-07-15,13.0,4.0,12.0,11.0,34.0,No
+EMP067,Neel Kapoor,54.0,Female,IT,Software Developer,139000.0,2019-10-21,12.0,4.0,33.0,5.0,21.0,No
+EMP160,Dev Deshmukh,29.0,Male,Marketing,Business Development Executive,81000.0,2021-11-26,5.0,4.0,46.0,12.0,11.0,No
+EMP075,Aarav Kapoor,25.0,Male,Finance,Finance Manager,101000.0,2020-04-28,3.0,5.0,55.0,8.0,35.0,No
+EMP053,Rohan Mishra,32.0,Male,Operations,Operations Executive,78000.0,2022-07-16,4.0,4.0,34.0,9.0,22.0,No
+EMP020,Diya Shah,27.0,Male,IT,System Administrator,102000.0,2015-06-14,3.0,4.0,38.0,2.0,11.0,Yes
+EMP169,Tara Deshmukh,56.0,Female,Operations,Operations Analyst,74000.0,2017-09-15,24.0,3.0,8.0,9.0,4.0,No
+EMP099,Diya Mehta,53.0,Female,Operations,Operations Analyst,147000.0,2021-03-29,4.0,5.0,15.0,7.0,39.0,No
+EMP246,Pooja Patel,59.0,Female,Operations,Operations Analyst,40000.0,,24.0,5.0,70.0,15.0,11.0,No
+EMP111,Pooja Mehta,29.0,Male,IT,Software Developer,24000.0,2019-12-09,0.0,3.0,16.0,15.0,21.0,No
+EMP094,Riya Rao,36.0,Female,Operations,Operations Analyst,78000.0,2019-10-01,14.0,5.0,62.0,2.0,8.0,No
